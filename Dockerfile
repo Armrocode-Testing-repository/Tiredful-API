@@ -1,4 +1,4 @@
-FROM alpine:3.9
+FROM alpine:3.25.1
 
 COPY . /app/
 
